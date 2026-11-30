@@ -1,0 +1,7 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","80185","No Shopping Action Required in Moderate Weather","","2026-11-30","failed","2026-11-30","","Weather Shopper Website","",""
+"","75058","Verify Home Menu Navigation Item and Components","","2026-11-30","failed","2026-11-30","","Website Navigation","",""
+"","6167","Check Body section is loaded correctly","","2026-11-30","failed","2026-11-30","","Website Navigation","",""
+"","68637","Shopping for Sunscreens in Hot Weather","","2026-11-30","failed","2026-11-30","","Weather Shopper Website","",""
+"","65524","Check Footer section is loaded correctly","","2026-11-30","failed","2026-11-30","","Website Navigation","",""
+"","78420","Shopping for Moisturizers in Cold Weather","","2026-11-30","failed","2026-11-30","","Weather Shopper Website","",""
